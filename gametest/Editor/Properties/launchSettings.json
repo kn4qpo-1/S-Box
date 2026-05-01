@@ -1,0 +1,9 @@
+{
+  "profiles": {
+    "Editor": {
+      "commandName": "Executable",
+      "executablePath": "../../../../../../../../Program Files (x86)/Steam/steamapps/common/sbox/sbox-dev.exe",
+      "commandLineArgs": "-project \u0022c:\\users\\kn4qp\\onedrive\\documents\\s\u0026box projects\\gametest\\gametest.sbproj\u0022"
+    }
+  }
+}
